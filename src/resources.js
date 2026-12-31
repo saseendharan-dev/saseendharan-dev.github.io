@@ -1,0 +1,23 @@
+// logo: a key from `tech` in components/shared.jsx
+export const resources = [
+  { group: 'Java', name: 'Learn Java', kind: 'Tutorials', logo: 'java', text: 'Lessons from the Java team at Oracle', url: 'https://dev.java/learn/' },
+  { group: 'Java', name: 'Java documentation', kind: 'Reference', logo: 'java', text: 'Guides and API reference for every version', url: 'https://docs.oracle.com/en/java/' },
+  { group: 'Java', name: 'Baeldung', kind: 'Articles', logo: 'java', text: 'Short, practical articles on Java and Spring', url: 'https://www.baeldung.com' },
+  { group: 'Spring', name: 'Spring Initializr', kind: 'Generator', logo: 'spring', text: 'Creates a new Spring Boot project in a minute', url: 'https://start.spring.io' },
+  { group: 'Spring', name: 'Spring guides', kind: 'Tutorials', logo: 'spring', text: 'Small guides that each build one thing', url: 'https://spring.io/guides' },
+  { group: 'Spring', name: 'Microservices.io', kind: 'Patterns', logo: 'micro', text: 'Common microservice patterns and their trade-offs', url: 'https://microservices.io/patterns/' },
+  { group: 'Database', name: 'PostgreSQL documentation', kind: 'Reference', logo: 'postgres', text: 'The official manual, with clear examples', url: 'https://www.postgresql.org/docs/current/' },
+  { group: 'Database', name: 'PostgreSQL Exercises', kind: 'Practice', logo: 'postgres', text: 'Practise SQL in the browser, from easy to hard', url: 'https://pgexercises.com' },
+  { group: 'Database', name: 'Use The Index, Luke', kind: 'Guide', logo: 'postgres', text: 'How database indexes work, written for developers', url: 'https://use-the-index-luke.com' },
+  { group: 'Front end', name: 'Angular tutorials', kind: 'Tutorials', logo: 'angular', text: 'Learn Angular by building in the browser', url: 'https://angular.dev/tutorials' },
+  { group: 'Front end', name: 'JavaScript.info', kind: 'Course', logo: 'js', text: 'Modern JavaScript from the basics up', url: 'https://javascript.info' },
+  { group: 'Front end', name: 'MDN Web Docs', kind: 'Reference', logo: 'html', text: 'The reference for HTML, CSS and JavaScript', url: 'https://developer.mozilla.org/en-US/' },
+  { group: 'Front end', name: 'Learn CSS', kind: 'Course', logo: 'css', text: 'A full CSS course from the web.dev team', url: 'https://web.dev/learn/css' },
+  { group: 'Front end', name: 'Bootstrap docs', kind: 'Reference', logo: 'bootstrap', text: 'Grid, components and utility classes', url: 'https://getbootstrap.com/docs/' },
+  { group: 'Tools', name: 'Learn Git Branching', kind: 'Game', logo: 'git', text: 'Understand branches by moving them around', url: 'https://learngitbranching.js.org' },
+  { group: 'Tools', name: 'Pro Git', kind: 'Free book', logo: 'git', text: 'The complete Git book, free to read online', url: 'https://git-scm.com/book/en/v2' },
+  { group: 'Tools', name: 'VS Code docs', kind: 'Reference', logo: 'vscode', text: 'Shortcuts, debugging and useful settings', url: 'https://code.visualstudio.com/docs' },
+  { group: 'Tools', name: 'Eclipse IDE', kind: 'Download', logo: 'eclipse', text: 'The Java editor and its latest packages', url: 'https://eclipseide.org' },
+  { group: 'AI tools', name: 'Claude Code docs', kind: 'Guide', logo: 'claude', text: 'Work on a project with Claude in the terminal', url: 'https://code.claude.com/docs' },
+  { group: 'AI tools', name: 'Cursor', kind: 'Download', logo: 'cursor', text: 'The AI code editor, with features and downloads', url: 'https://cursor.com' },
+]
